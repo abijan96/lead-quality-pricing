@@ -1,0 +1,1613 @@
+{
+ "junk_email_n": 149,
+ "junk_cc_share": 53.9,
+ "junk_v1_false_positives": 13,
+ "junk_v1_missed": 3,
+ "junk_rates": {
+  "closed": 8.7,
+  "bad": 30.2,
+  "n": 149
+ },
+ "resubmit": {
+  "people": 17,
+  "leads": 35,
+  "closed": 2.9,
+  "bad": 20.0
+ },
+ "dup_vendorid_pairs": 1,
+ "null_vendorid": 8,
+ "null_vendorid_converted": 3,
+ "forensics_ms0_disp": 100.0,
+ "forensics_ms0_unknown": 0.3,
+ "legacy_band_months": {
+  "2009-04": 146,
+  "2009-05": 125
+ },
+ "size_rename": {
+  "2009-04": {
+   "300250": 518,
+   "302252": 0
+  },
+  "2009-05": {
+   "300250": 145,
+   "302252": 435
+  },
+  "2009-06": {
+   "300250": 60,
+   "302252": 549
+  },
+  "2009-07": {
+   "300250": 55,
+   "302252": 477
+  },
+  "2009-08": {
+   "300250": 35,
+   "302252": 403
+  },
+  "2009-09": {
+   "300250": 36,
+   "302252": 308
+  }
+ },
+ "absent_states": [
+  "DE",
+  "GA",
+  "ID",
+  "KS",
+  "KY",
+  "ME",
+  "MN",
+  "MS",
+  "NC",
+  "NH",
+  "NJ",
+  "OH",
+  "RI",
+  "SC",
+  "TN",
+  "UT",
+  "VT",
+  "WI",
+  "WY"
+ ],
+ "score_onset": {
+  "PhoneScore": "2009-06-26",
+  "AddressScore": "2009-07-10"
+ },
+ "content_check": {
+  "campaign_adgroup_keyword_hits": 0,
+  "utm_content_param_rows": 2749
+ },
+ "n": 3021,
+ "closed_rate": 8.11,
+ "good_rate": 13.01,
+ "bad_rate": 16.15,
+ "blank_rate": 70.84,
+ "groups": {
+  "Unknown": 2140,
+  "Bad": 488,
+  "Closed": 245,
+  "EP": 148
+ },
+ "status_counts": {
+  "(blank)": 2140,
+  "Closed": 245,
+  "Contacted - Doesn't Qualify": 212,
+  "Unable to contact - Bad Contact Information": 191,
+  "EP Confirmed": 130,
+  "Contacted - Invalid Profile": 85,
+  "EP Sent": 16,
+  "EP Received": 2
+ },
+ "trend": [
+  {
+   "month": "2009-04",
+   "n": 518,
+   "closed_k": 56,
+   "closed_rate": 10.81,
+   "ci_lo": 8.42,
+   "ci_hi": 13.78,
+   "good_rate": 15.25,
+   "ep_k": 23,
+   "bad_k": 57,
+   "bad_rate": 11.0,
+   "unknown_k": 382,
+   "disp_rate": 26.3,
+   "bad_share_disp": 41.9
+  },
+  {
+   "month": "2009-05",
+   "n": 580,
+   "closed_k": 37,
+   "closed_rate": 6.38,
+   "ci_lo": 4.66,
+   "ci_hi": 8.67,
+   "good_rate": 10.17,
+   "ep_k": 22,
+   "bad_k": 57,
+   "bad_rate": 9.83,
+   "unknown_k": 464,
+   "disp_rate": 20.0,
+   "bad_share_disp": 49.1
+  },
+  {
+   "month": "2009-06",
+   "n": 609,
+   "closed_k": 63,
+   "closed_rate": 10.34,
+   "ci_lo": 8.17,
+   "ci_hi": 13.02,
+   "good_rate": 14.12,
+   "ep_k": 23,
+   "bad_k": 141,
+   "bad_rate": 23.15,
+   "unknown_k": 382,
+   "disp_rate": 37.3,
+   "bad_share_disp": 62.1
+  },
+  {
+   "month": "2009-07",
+   "n": 532,
+   "closed_k": 33,
+   "closed_rate": 6.2,
+   "ci_lo": 4.45,
+   "ci_hi": 8.58,
+   "good_rate": 9.21,
+   "ep_k": 16,
+   "bad_k": 110,
+   "bad_rate": 20.68,
+   "unknown_k": 373,
+   "disp_rate": 29.9,
+   "bad_share_disp": 69.2
+  },
+  {
+   "month": "2009-08",
+   "n": 438,
+   "closed_k": 41,
+   "closed_rate": 9.36,
+   "ci_lo": 6.98,
+   "ci_hi": 12.45,
+   "good_rate": 14.16,
+   "ep_k": 21,
+   "bad_k": 67,
+   "bad_rate": 15.3,
+   "unknown_k": 309,
+   "disp_rate": 29.5,
+   "bad_share_disp": 51.9
+  },
+  {
+   "month": "2009-09",
+   "n": 344,
+   "closed_k": 15,
+   "closed_rate": 4.36,
+   "ci_lo": 2.66,
+   "ci_hi": 7.07,
+   "good_rate": 16.86,
+   "ep_k": 43,
+   "bad_k": 56,
+   "bad_rate": 16.28,
+   "unknown_k": 230,
+   "disp_rate": 33.1,
+   "bad_share_disp": 49.1
+  }
+ ],
+ "q1": {
+  "closed_slope": -0.0975,
+  "closed_p": 0.0209,
+  "good_slope": 0.0258,
+  "good_p": 0.443,
+  "bad_slope": 0.1015,
+  "bad_p": 0.0009,
+  "mature_slope": -0.0141,
+  "mature_p": 0.8915,
+  "mature_n": 1707,
+  "bad_share_disp_chi2_p": 1.1e-05,
+  "disp_rate_range": [
+   20.0,
+   37.3
+  ],
+  "ep_share_sep": 74.1,
+  "lpm": {
+   "closed": -0.72,
+   "mature": -0.12,
+   "good": 0.29,
+   "bad": 1.38
+  }
+ },
+ "drivers": [
+  {
+   "factor": "Channel (call center vs online)",
+   "p_closed": 0.4114,
+   "p_bad": 0.0002,
+   "test": "chi2",
+   "n": 3021,
+   "levels": [
+    {
+     "level": "Call center",
+     "n": 271,
+     "closed": 9.6,
+     "good": 16.2,
+     "bad": 24.4,
+     "small_n": false
+    },
+    {
+     "level": "Online form",
+     "n": 2750,
+     "closed": 8.0,
+     "good": 12.7,
+     "bad": 15.3,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.5759,
+   "p_bad_fdr": 0.0005
+  },
+  {
+   "factor": "Traffic partner (excl. advertise.com n=3)",
+   "p_closed": 0.1353,
+   "p_bad": 0.0016,
+   "test": "chi2",
+   "n": 3018,
+   "levels": [
+    {
+     "level": "adknowledge",
+     "n": 171,
+     "closed": 12.3,
+     "good": 18.7,
+     "bad": 13.5,
+     "small_n": false
+    },
+    {
+     "level": "call center",
+     "n": 271,
+     "closed": 9.6,
+     "good": 16.2,
+     "bad": 24.4,
+     "small_n": false
+    },
+    {
+     "level": "google",
+     "n": 1618,
+     "closed": 7.6,
+     "good": 11.1,
+     "bad": 15.6,
+     "small_n": false
+    },
+    {
+     "level": "yahoo",
+     "n": 958,
+     "closed": 7.7,
+     "good": 14.2,
+     "bad": 15.3,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.4734,
+   "p_bad_fdr": 0.0033
+  },
+  {
+   "factor": "Branded vs generic ad",
+   "p_closed": 0.6528,
+   "p_bad": 0.6633,
+   "test": "chi2",
+   "n": 3021,
+   "levels": [
+    {
+     "level": "Branded",
+     "n": 1206,
+     "closed": 7.8,
+     "good": 13.0,
+     "bad": 15.8,
+     "small_n": false
+    },
+    {
+     "level": "Generic",
+     "n": 1815,
+     "closed": 8.3,
+     "good": 13.0,
+     "bad": 16.4,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.8309,
+   "p_bad_fdr": 0.7464
+  },
+  {
+   "factor": "Creative (within generic campaign)",
+   "p_closed": 0.2824,
+   "p_bad": 0.0011,
+   "test": "chi2",
+   "n": 1815,
+   "levels": [
+    {
+     "level": "1DC",
+     "n": 620,
+     "closed": 9.2,
+     "good": 14.2,
+     "bad": 19.0,
+     "small_n": false
+    },
+    {
+     "level": "1DC-BlueMeter",
+     "n": 92,
+     "closed": 14.1,
+     "good": 15.2,
+     "bad": 4.3,
+     "small_n": false
+    },
+    {
+     "level": "1DC-Head2",
+     "n": 89,
+     "closed": 12.4,
+     "good": 15.7,
+     "bad": 9.0,
+     "small_n": false
+    },
+    {
+     "level": "1DC-Head3",
+     "n": 75,
+     "closed": 5.3,
+     "good": 6.7,
+     "bad": 9.3,
+     "small_n": false
+    },
+    {
+     "level": "1DC-white",
+     "n": 436,
+     "closed": 7.3,
+     "good": 10.3,
+     "bad": 15.8,
+     "small_n": false
+    },
+    {
+     "level": "1DC-yellowarrow",
+     "n": 49,
+     "closed": 6.1,
+     "good": 24.5,
+     "bad": 18.4,
+     "small_n": false
+    },
+    {
+     "level": "1DC-yellowarrow-blue",
+     "n": 232,
+     "closed": 6.5,
+     "good": 13.4,
+     "bad": 21.1,
+     "small_n": false
+    },
+    {
+     "level": "1DC-yellowarrow-dark",
+     "n": 135,
+     "closed": 7.4,
+     "good": 11.1,
+     "bad": 18.5,
+     "small_n": false
+    },
+    {
+     "level": "2DC-BlueMeter",
+     "n": 87,
+     "closed": 6.9,
+     "good": 13.8,
+     "bad": 10.3,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.5759,
+   "p_bad_fdr": 0.0025
+  },
+  {
+   "factor": "Debt level band",
+   "p_closed": 0.0062,
+   "p_bad": 0.0,
+   "test": "chi2",
+   "n": 3021,
+   "levels": [
+    {
+     "level": "7500-10000",
+     "n": 442,
+     "closed": 5.0,
+     "good": 7.0,
+     "bad": 24.7,
+     "small_n": false
+    },
+    {
+     "level": "7500-15000",
+     "n": 271,
+     "closed": 7.0,
+     "good": 11.4,
+     "bad": 9.6,
+     "small_n": false
+    },
+    {
+     "level": "10001-15000",
+     "n": 291,
+     "closed": 11.7,
+     "good": 18.6,
+     "bad": 16.8,
+     "small_n": false
+    },
+    {
+     "level": "15001-20000",
+     "n": 408,
+     "closed": 8.6,
+     "good": 14.0,
+     "bad": 12.0,
+     "small_n": false
+    },
+    {
+     "level": "20001-30000",
+     "n": 456,
+     "closed": 8.8,
+     "good": 15.8,
+     "bad": 15.4,
+     "small_n": false
+    },
+    {
+     "level": "30001-50000",
+     "n": 496,
+     "closed": 7.9,
+     "good": 12.3,
+     "bad": 16.9,
+     "small_n": false
+    },
+    {
+     "level": "50001-70000",
+     "n": 245,
+     "closed": 9.0,
+     "good": 15.5,
+     "bad": 13.9,
+     "small_n": false
+    },
+    {
+     "level": "70001-90000",
+     "n": 131,
+     "closed": 13.7,
+     "good": 19.1,
+     "bad": 12.2,
+     "small_n": false
+    },
+    {
+     "level": "90000-100000",
+     "n": 90,
+     "closed": 10.0,
+     "good": 12.2,
+     "bad": 14.4,
+     "small_n": false
+    },
+    {
+     "level": "More_than_100000",
+     "n": 191,
+     "closed": 3.7,
+     "good": 6.8,
+     "bad": 19.9,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.0435,
+   "p_bad_fdr": 0.0
+  },
+  {
+   "factor": "PhoneScore (scored era)",
+   "p_closed": 0.0816,
+   "p_bad": 0.3398,
+   "test": "chi2",
+   "n": 1297,
+   "levels": [
+    {
+     "level": "1-2",
+     "n": 147,
+     "closed": 4.1,
+     "good": 10.2,
+     "bad": 18.4,
+     "small_n": false
+    },
+    {
+     "level": "3-4",
+     "n": 576,
+     "closed": 5.7,
+     "good": 10.4,
+     "bad": 19.1,
+     "small_n": false
+    },
+    {
+     "level": "5",
+     "n": 574,
+     "closed": 8.4,
+     "good": 15.9,
+     "bad": 15.9,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.3806,
+   "p_bad_fdr": 0.4325
+  },
+  {
+   "factor": "AddressScore (scored era)",
+   "p_closed": 0.3287,
+   "p_bad": 0.0288,
+   "test": "chi2",
+   "n": 1171,
+   "levels": [
+    {
+     "level": "1-2",
+     "n": 160,
+     "closed": 5.6,
+     "good": 13.1,
+     "bad": 20.0,
+     "small_n": false
+    },
+    {
+     "level": "3-4",
+     "n": 141,
+     "closed": 4.3,
+     "good": 7.8,
+     "bad": 24.1,
+     "small_n": false
+    },
+    {
+     "level": "5",
+     "n": 870,
+     "closed": 7.4,
+     "good": 13.8,
+     "bad": 15.6,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.5759,
+   "p_bad_fdr": 0.0448
+  },
+  {
+   "factor": "Placeholder email (v2 definition)",
+   "p_closed": 0.8981,
+   "p_bad": 0.0,
+   "test": "chi2",
+   "n": 3021,
+   "levels": [
+    {
+     "level": "False",
+     "n": 2872,
+     "closed": 8.1,
+     "good": 13.0,
+     "bad": 15.4,
+     "small_n": false
+    },
+    {
+     "level": "True",
+     "n": 149,
+     "closed": 8.7,
+     "good": 14.1,
+     "bad": 30.2,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.8981,
+   "p_bad_fdr": 0.0
+  },
+  {
+   "factor": "Repeat submitter (real emails)",
+   "p_closed": 0.3593,
+   "p_bad": 0.6958,
+   "test": "Fisher",
+   "n": 3021,
+   "levels": [
+    {
+     "level": "False",
+     "n": 2986,
+     "closed": 8.2,
+     "good": 13.1,
+     "bad": 16.1,
+     "small_n": false
+    },
+    {
+     "level": "True",
+     "n": 35,
+     "closed": 2.9,
+     "good": 5.7,
+     "bad": 20.0,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.5759,
+   "p_bad_fdr": 0.7464
+  },
+  {
+   "factor": "Student-loan keywords (of keyword traffic)",
+   "p_closed": 0.0,
+   "p_bad": 0.0,
+   "test": "Fisher",
+   "n": 979,
+   "levels": [
+    {
+     "level": "False",
+     "n": 884,
+     "closed": 11.0,
+     "good": 15.2,
+     "bad": 14.1,
+     "small_n": false
+    },
+    {
+     "level": "True",
+     "n": 95,
+     "closed": 0.0,
+     "good": 1.1,
+     "bad": 32.6,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.0006,
+   "p_bad_fdr": 0.0
+  },
+  {
+   "factor": "State (top 6 vs other)",
+   "p_closed": 0.7129,
+   "p_bad": 0.7464,
+   "test": "chi2",
+   "n": 3021,
+   "levels": [
+    {
+     "level": "CA",
+     "n": 463,
+     "closed": 9.5,
+     "good": 15.8,
+     "bad": 15.8,
+     "small_n": false
+    },
+    {
+     "level": "FL",
+     "n": 261,
+     "closed": 6.9,
+     "good": 12.6,
+     "bad": 16.5,
+     "small_n": false
+    },
+    {
+     "level": "IL",
+     "n": 186,
+     "closed": 7.5,
+     "good": 9.7,
+     "bad": 14.5,
+     "small_n": false
+    },
+    {
+     "level": "MI",
+     "n": 145,
+     "closed": 7.6,
+     "good": 11.7,
+     "bad": 15.9,
+     "small_n": false
+    },
+    {
+     "level": "NY",
+     "n": 283,
+     "closed": 6.0,
+     "good": 9.9,
+     "bad": 17.7,
+     "small_n": false
+    },
+    {
+     "level": "Other",
+     "n": 1358,
+     "closed": 8.3,
+     "good": 13.4,
+     "bad": 16.9,
+     "small_n": false
+    },
+    {
+     "level": "TX",
+     "n": 325,
+     "closed": 8.6,
+     "good": 12.9,
+     "bad": 13.2,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.8317,
+   "p_bad_fdr": 0.7464
+  },
+  {
+   "factor": "Day of week",
+   "p_closed": 0.3294,
+   "p_bad": 0.0031,
+   "test": "chi2",
+   "n": 3021,
+   "levels": [
+    {
+     "level": "Friday",
+     "n": 407,
+     "closed": 7.6,
+     "good": 11.5,
+     "bad": 16.7,
+     "small_n": false
+    },
+    {
+     "level": "Monday",
+     "n": 502,
+     "closed": 9.0,
+     "good": 14.5,
+     "bad": 18.5,
+     "small_n": false
+    },
+    {
+     "level": "Saturday",
+     "n": 366,
+     "closed": 9.3,
+     "good": 13.4,
+     "bad": 11.7,
+     "small_n": false
+    },
+    {
+     "level": "Sunday",
+     "n": 356,
+     "closed": 5.1,
+     "good": 10.7,
+     "bad": 11.8,
+     "small_n": false
+    },
+    {
+     "level": "Thursday",
+     "n": 407,
+     "closed": 7.6,
+     "good": 11.8,
+     "bad": 14.7,
+     "small_n": false
+    },
+    {
+     "level": "Tuesday",
+     "n": 515,
+     "closed": 9.3,
+     "good": 14.4,
+     "bad": 16.7,
+     "small_n": false
+    },
+    {
+     "level": "Wednesday",
+     "n": 468,
+     "closed": 8.1,
+     "good": 13.7,
+     "bad": 20.5,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.5759,
+   "p_bad_fdr": 0.0055
+  },
+  {
+   "factor": "Widget page count (1DC vs 2DC)",
+   "p_closed": 0.8503,
+   "p_bad": 0.3056,
+   "test": "chi2",
+   "n": 3021,
+   "levels": [
+    {
+     "level": "1-step",
+     "n": 2859,
+     "closed": 8.1,
+     "good": 13.0,
+     "bad": 16.3,
+     "small_n": false
+    },
+    {
+     "level": "2-step",
+     "n": 162,
+     "closed": 7.4,
+     "good": 12.3,
+     "bad": 13.0,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.8981,
+   "p_bad_fdr": 0.4278
+  },
+  {
+   "factor": "Ad position on page (zone)",
+   "p_closed": 0.4114,
+   "p_bad": 0.0002,
+   "test": "chi2",
+   "n": 3021,
+   "levels": [
+    {
+     "level": "Top Right-300x250",
+     "n": 271,
+     "closed": 9.6,
+     "good": 16.2,
+     "bad": 24.4,
+     "small_n": false
+    },
+    {
+     "level": "TopLeft-302252",
+     "n": 2750,
+     "closed": 8.0,
+     "good": 12.7,
+     "bad": 15.3,
+     "small_n": false
+    }
+   ],
+   "p_closed_fdr": 0.5759,
+   "p_bad_fdr": 0.0005
+  }
+ ],
+ "student_loan": {
+  "n": 95,
+  "closes": 0,
+  "bad": 32.6,
+  "fisher_p": 0.0,
+  "kw_traffic_n": 979,
+  "spend": 2850,
+  "expected_closes": 7.7,
+  "p_zero_if_average": 0.00032,
+  "kw_counts": {
+   "student loan default": 51,
+   "loan default help": 44
+  }
+ },
+ "email_domains": [
+  {
+   "domain": "yahoo.com",
+   "n": 1117,
+   "closed": 7.1,
+   "bad": 16.2
+  },
+  {
+   "domain": "aol.com",
+   "n": 278,
+   "closed": 9.0,
+   "bad": 12.6
+  },
+  {
+   "domain": "hotmail.com",
+   "n": 274,
+   "closed": 7.7,
+   "bad": 22.6
+  },
+  {
+   "domain": "gmail.com",
+   "n": 189,
+   "closed": 7.4,
+   "bad": 16.9
+  },
+  {
+   "domain": "comcast.net",
+   "n": 106,
+   "closed": 9.4,
+   "bad": 12.3
+  },
+  {
+   "domain": "sbcglobal.net",
+   "n": 91,
+   "closed": 8.8,
+   "bad": 7.7
+  },
+  {
+   "domain": "msn.com",
+   "n": 75,
+   "closed": 6.7,
+   "bad": 18.7
+  },
+  {
+   "domain": "verizon.net",
+   "n": 63,
+   "closed": 12.7,
+   "bad": 14.3
+  }
+ ],
+ "sq_themes": [
+  {
+   "theme": "other",
+   "n": 748,
+   "closed": 10.8,
+   "bad": 13.9
+  },
+  {
+   "theme": "consolidation",
+   "n": 187,
+   "closed": 6.4,
+   "bad": 12.8
+  },
+  {
+   "theme": "loan",
+   "n": 148,
+   "closed": 2.0,
+   "bad": 31.1
+  },
+  {
+   "theme": "credit card",
+   "n": 99,
+   "closed": 13.1,
+   "bad": 11.1
+  },
+  {
+   "theme": "relief",
+   "n": 55,
+   "closed": 14.5,
+   "bad": 9.1
+  },
+  {
+   "theme": "settlement",
+   "n": 28,
+   "closed": 10.7,
+   "bad": 17.9
+  }
+ ],
+ "multivariate_closed": {
+  "Intercept": {
+   "coef": -1.848,
+   "p": 0.0
+  },
+  "debt[T.high]": {
+   "coef": -0.954,
+   "p": 0.015
+  },
+  "debt[T.low]": {
+   "coef": -0.552,
+   "p": 0.0187
+  },
+  "partner[T.call center]": {
+   "coef": -0.189,
+   "p": 0.5483
+  },
+  "partner[T.google]": {
+   "coef": -0.446,
+   "p": 0.0784
+  },
+  "partner[T.yahoo]": {
+   "coef": -0.483,
+   "p": 0.0674
+  },
+  "creative[T.strong]": {
+   "coef": 0.422,
+   "p": 0.0926
+  },
+  "creative[T.weak]": {
+   "coef": -0.031,
+   "p": 0.8892
+  },
+  "mi": {
+   "coef": -0.046,
+   "p": 0.3427
+  }
+ },
+ "multivariate_bad": {
+  "Intercept": {
+   "coef": -2.0,
+   "p": 0.0
+  },
+  "debt[T.high]": {
+   "coef": 0.418,
+   "p": 0.0296
+  },
+  "debt[T.low]": {
+   "coef": 0.569,
+   "p": 0.0
+  },
+  "partner[T.call center]": {
+   "coef": 0.269,
+   "p": 0.4114
+  },
+  "partner[T.google]": {
+   "coef": 0.08,
+   "p": 0.7358
+  },
+  "partner[T.yahoo]": {
+   "coef": 0.122,
+   "p": 0.6156
+  },
+  "creative[T.strong]": {
+   "coef": -0.812,
+   "p": 0.0097
+  },
+  "creative[T.weak]": {
+   "coef": 0.226,
+   "p": 0.1252
+  },
+  "junk_email": {
+   "coef": 0.699,
+   "p": 0.0171
+  },
+  "mi": {
+   "coef": 0.031,
+   "p": 0.3876
+  }
+ },
+ "lever_selection_rule": {
+  "train_baseline": 9.14,
+  "rule": "train n>=20 and train close rate < 70% of train baseline",
+  "levers": {
+   "L1 Pause student-loan keywords": {
+    "train_n": 64,
+    "train_rate": 0.0,
+    "qualifies": true
+   },
+   "L2 De-dupe repeat submissions": {
+    "train_n": 11,
+    "train_rate": 0.0,
+    "qualifies": false
+   },
+   "L3 Stop buying sub-$10k debt": {
+    "train_n": 165,
+    "train_rate": 6.06,
+    "qualifies": true
+   },
+   "L4 Stop buying $100k+ debt": {
+    "train_n": 117,
+    "train_rate": 5.13,
+    "qualifies": true
+   },
+   "L5 Retire yellowarrow-blue creative": {
+    "train_n": 57,
+    "train_rate": 8.77,
+    "qualifies": false
+   }
+  }
+ },
+ "holdout": {
+  "test_n": 1314,
+  "test_rate": 6.77,
+  "kept_n": 941,
+  "kept_rate": 8.08,
+  "kept_ci": [
+   6.5,
+   9.99
+  ],
+  "removed_n": 373,
+  "removed_rate": 3.49,
+  "lift_pts": 1.3,
+  "test_bad": 17.7,
+  "kept_bad": 15.2
+ },
+ "stack": [
+  {
+   "step": "Baseline",
+   "n": 3021,
+   "k": 245,
+   "rate": 8.11,
+   "ci": [
+    7.19,
+    9.14
+   ]
+  },
+  {
+   "step": "L1 Pause student-loan keywords",
+   "n": 2926,
+   "k": 245,
+   "rate": 8.37,
+   "ci": [
+    7.42,
+    9.43
+   ],
+   "removed_n": 95,
+   "removed_rate": 0.0
+  },
+  {
+   "step": "L3 Stop buying sub-$10k debt",
+   "n": 2497,
+   "k": 223,
+   "rate": 8.93,
+   "ci": [
+    7.87,
+    10.11
+   ],
+   "removed_n": 429,
+   "removed_rate": 5.13
+  },
+  {
+   "step": "L4 Stop buying $100k+ debt",
+   "n": 2313,
+   "k": 216,
+   "rate": 9.34,
+   "ci": [
+    8.22,
+    10.59
+   ],
+   "removed_n": 184,
+   "removed_rate": 3.8
+  }
+ ],
+ "stack_selection_p": 1e-05,
+ "phone_gate": {
+  "scored_n": 941,
+  "gated_n": 517,
+  "kept_n": 424,
+  "rate_before": 8.08,
+  "rate_after": 10.14,
+  "ci": [
+   7.62,
+   13.38
+  ],
+  "gated_rate": 6.38,
+  "before_ci": [
+   6.5,
+   9.99
+  ]
+ },
+ "deal": {
+  "current": {
+   "n": 3021,
+   "rate": 8.11,
+   "rev": 90630,
+   "cpc": 370
+  },
+  "filtered": {
+   "n": 2313,
+   "rate": 9.34,
+   "ci": [
+    8.22,
+    10.59
+   ],
+   "rev": 76329,
+   "cpc": 353
+  },
+  "volume_lost_pct": 23.4,
+  "target": 9.6,
+  "target_in_ci": true,
+  "adv_closes_current": 245,
+  "adv_closes_filtered": 216,
+  "adv_closes_drop_pct": 11.8,
+  "breakeven_rebuild_n": 434,
+  "breakeven_rebuild_pct": 61.3,
+  "breakeven_cpl": 20.2,
+  "profit_sens": {
+   "10": {
+    "today": 60420,
+    "filtered": 53199,
+    "delta": -7221
+   },
+   "20": {
+    "today": 30210,
+    "filtered": 30069,
+    "delta": -141
+   },
+   "25": {
+    "today": 15105,
+    "filtered": 18504,
+    "delta": 3399
+   }
+  },
+  "gap_closed_pct": 82.6
+ },
+ "creative_realloc": {
+  "strong_rate": 13.26,
+  "strong_n": 181,
+  "weak_rate": 6.73,
+  "weak_n": 416,
+  "strong_k": 24,
+  "weak_k": 28,
+  "strong_ci": [
+   9.07,
+   18.97
+  ],
+  "weak_ci": [
+   4.7,
+   9.56
+  ],
+  "strong_bad": 6.63,
+  "weak_bad": 19.95,
+  "strong_bad_ci": [
+   3.83,
+   11.23
+  ],
+  "weak_bad_ci": [
+   16.39,
+   24.06
+  ]
+ },
+ "power": {
+  "creative_per_arm": 331,
+  "portfolio_per_arm": 5705,
+  "method": "two-proportion z test, alpha .05 two-sided, 80% power"
+ },
+ "june_attr": {
+  "partner": [
+   {
+    "level": "google",
+    "may_n": 260,
+    "jun_n": 298,
+    "may_bad": 10.8,
+    "jun_bad": 23.2,
+    "delta_pts": 12.4
+   },
+   {
+    "level": "yahoo",
+    "may_n": 240,
+    "jun_n": 222,
+    "may_bad": 8.3,
+    "jun_bad": 20.7,
+    "delta_pts": 12.4
+   },
+   {
+    "level": "call center",
+    "may_n": 44,
+    "jun_n": 60,
+    "may_bad": 13.6,
+    "jun_bad": 33.3,
+    "delta_pts": 19.7
+   }
+  ],
+  "channel": [
+   {
+    "level": "Online form",
+    "may_n": 536,
+    "jun_n": 549,
+    "may_bad": 9.5,
+    "jun_bad": 22.0,
+    "delta_pts": 12.5
+   },
+   {
+    "level": "Call center",
+    "may_n": 44,
+    "jun_n": 60,
+    "may_bad": 13.6,
+    "jun_bad": 33.3,
+    "delta_pts": 19.7
+   }
+  ],
+  "debt": [
+   {
+    "level": "mid",
+    "may_n": 496,
+    "jun_n": 442,
+    "may_bad": 8.9,
+    "jun_bad": 20.4,
+    "delta_pts": 11.5
+   },
+   {
+    "level": "high",
+    "may_n": 46,
+    "jun_n": 40,
+    "may_bad": 10.9,
+    "jun_bad": 27.5,
+    "delta_pts": 16.6
+   }
+  ],
+  "creative": [
+   {
+    "level": "other",
+    "may_n": 556,
+    "jun_n": 546,
+    "may_bad": 10.1,
+    "jun_bad": 22.7,
+    "delta_pts": 12.6
+   }
+  ],
+  "branded": [
+   {
+    "level": "Generic",
+    "may_n": 360,
+    "jun_n": 330,
+    "may_bad": 8.9,
+    "jun_bad": 25.2,
+    "delta_pts": 16.3
+   },
+   {
+    "level": "Branded",
+    "may_n": 220,
+    "jun_n": 279,
+    "may_bad": 11.4,
+    "jun_bad": 20.8,
+    "delta_pts": 9.4
+   }
+  ],
+  "mix_check": {
+   "partner": {
+    "may_actual": 9.9,
+    "jun_actual": 23.2,
+    "jun_at_may_mix": 22.8
+   },
+   "channel": {
+    "may_actual": 9.8,
+    "jun_actual": 23.2,
+    "jun_at_may_mix": 22.9
+   },
+   "debt_grp3": {
+    "may_actual": 9.8,
+    "jun_actual": 23.2,
+    "jun_at_may_mix": 21.7
+   }
+  },
+  "partners_covered": 3,
+  "partners_rose": 3,
+  "bad_status_rates": {
+   "2009-05": {
+    "Unable to Contact": 5.5,
+    "Invalid Profile": 4.1,
+    "Doesn't Qualify": 0.2
+   },
+   "2009-06": {
+    "Unable to Contact": 8.4,
+    "Invalid Profile": 3.3,
+    "Doesn't Qualify": 11.5
+   }
+  },
+  "sl_share": {
+   "2009-05": 4.3,
+   "2009-06": 3.6
+  },
+  "junk_share": {
+   "2009-05": 3.4,
+   "2009-06": 6.1
+  },
+  "sub10k_share": {
+   "2009-05": 6.6,
+   "2009-06": 20.9
+  },
+  "dq_by_month": {
+   "2009-04": 0.0,
+   "2009-05": 0.2,
+   "2009-06": 11.5,
+   "2009-07": 13.5,
+   "2009-08": 7.8,
+   "2009-09": 10.2
+  },
+  "utc_by_month": {
+   "2009-04": 8.1,
+   "2009-05": 5.5,
+   "2009-06": 8.4,
+   "2009-07": 5.6,
+   "2009-08": 5.3,
+   "2009-09": 3.8
+  },
+  "inv_by_month": {
+   "2009-04": 2.9,
+   "2009-05": 4.1,
+   "2009-06": 3.3,
+   "2009-07": 1.5,
+   "2009-08": 2.3,
+   "2009-09": 2.3
+  },
+  "dq_within_debt": {
+   "low": {
+    "2009-05": 0.0,
+    "2009-06": 16.5
+   },
+   "mid": {
+    "2009-05": 0.2,
+    "2009-06": 10.2
+   }
+  }
+ },
+ "sub10k_within_month": [
+  {
+   "month": "2009-05",
+   "low": 2.6,
+   "mid": 7.1
+  },
+  {
+   "month": "2009-06",
+   "low": 7.1,
+   "mid": 11.5
+  },
+  {
+   "month": "2009-07",
+   "low": 4.4,
+   "mid": 7.0
+  },
+  {
+   "month": "2009-08",
+   "low": 4.5,
+   "mid": 11.2
+  },
+  {
+   "month": "2009-09",
+   "low": 4.0,
+   "mid": 4.8
+  }
+ ],
+ "debt_groups": {
+  "low": {
+   "n": 442,
+   "closed": 5.0,
+   "bad": 24.7
+  },
+  "mid": {
+   "n": 2388,
+   "closed": 9.0,
+   "bad": 14.3
+  },
+  "high": {
+   "n": 191,
+   "closed": 3.7,
+   "bad": 19.9
+  }
+ },
+ "waffle": {
+  "typical_closed": 8,
+  "typical_bad": 15,
+  "sl_n": 95,
+  "sl_closed": 0,
+  "sl_bad": 31
+ },
+ "merge_examples": [
+  {
+   "id": "HAXhknWA\u2026",
+   "status": "Closed",
+   "ts": "2009-06-18 00:00:00"
+  },
+  {
+   "id": "Y6k8_8ev\u2026",
+   "status": "EP Confirmed",
+   "ts": "2009-06-10 00:00:00"
+  },
+  {
+   "id": "94AB0C2C\u2026",
+   "status": "(blank)",
+   "ts": "2009-07-29 14:50:06.657000"
+  }
+ ],
+ "low_combined_share": {
+  "2009-04": 28.2,
+  "2009-05": 31.6,
+  "2009-06": 33.7,
+  "2009-07": 33.8,
+  "2009-08": 37.4,
+  "2009-09": 36.6
+ },
+ "sep_projection": {
+  "conv": 0.696,
+  "current": 4.4,
+  "projected": 13.1,
+  "half": 8.7,
+  "ep_n": 43,
+  "ep_confirmed": 37
+ },
+ "weekday_era": {
+  "pre_p": 0.2084,
+  "post_p": 0.0646,
+  "weekend_cc_share": 4.0,
+  "weekday_cc_share": 10.5
+ },
+ "zone_check": {
+  "collinear_with_channel": true,
+  "zones": {
+   "TopLeft-302252": 2750,
+   "Top Right-300x250": 271
+  }
+ },
+ "theme_low_share": {
+  "consolidation": 15.0,
+  "credit card": 17.0,
+  "loan": 13.3,
+  "other": 15.9,
+  "relief": 4.5,
+  "settlement": 7.7
+ },
+ "stack_overlap": {
+  "sub10k": 13,
+  "high": 7
+ },
+ "refdomain_scope": {
+  "domains": 372,
+  "top_n": 573,
+  "n_ge30": 8
+ },
+ "assumptions": [
+  {
+   "a": "\u201cLead quality\u201d = close rate",
+   "why": "Q3's 8.0% matches this file's 8.11% close rate; EP statuses tracked as leading indicator",
+   "check": "stated in memo as an inference"
+  },
+  {
+   "a": "Blank CallStatus = the brief\u2019s \u201cUnknown\u201d group",
+   "why": "no row is labeled Unknown; blanks + 3 named groups partition all 3,021 rows exactly",
+   "check": "partition check passes"
+  },
+  {
+   "a": "300250 and 302252 are one widget",
+   "why": "stated in the brief; renaming is temporal (Apr = 300250 only, May+ = 302252)",
+   "check": "timeline verified"
+  },
+  {
+   "a": "google/Google are one partner",
+   "why": "case variants of the same source",
+   "check": "merged; counts reconcile"
+  },
+  {
+   "a": "Placeholder-email definition",
+   "why": "exact local-part/domain lists after auditing every match; v1 regex false-flagged 13 real surnames ending in -no (fixed) and missed 3 (added)",
+   "check": "audit checks pass"
+  },
+  {
+   "a": "7500-15000 band kept as reported",
+   "why": "legacy form band, Apr-May only, replaced by split bands; overlaps neighbors so cannot be reassigned",
+   "check": "timeline verified"
+  },
+  {
+   "a": "Sub-$10k lever is not a cohort-age artifact",
+   "why": "band exists only from May; within every month May-Sep its close rate trails mid bands (2.6 vs 7.1 ... 4.0 vs 4.8)",
+   "check": "within-month comparison, QC-checked"
+  },
+  {
+   "a": "Time-of-day analysis excluded",
+   "why": "dispositioned rows carry date-only timestamps (midnight fingerprint)",
+   "check": "forensics check passes"
+  },
+  {
+   "a": "No content-network traffic in subset",
+   "why": "brief mentions 'content' campaigns; string appears only inside utm_content= URL parameters, never as a campaign",
+   "check": "all columns searched"
+  },
+  {
+   "a": "19 states absent (incl. GA, NC, NJ, OH)",
+   "why": "pattern consistent with upstream state-eligibility filtering for debt settlement; treated as observation, not assumption",
+   "check": "flagged for confirmation"
+  },
+  {
+   "a": "PhoneScore exists before a lead is sold",
+   "why": "verification scores are stamped by the scoring vendor at capture, so a sale-time gate is operationally possible; the file cannot prove the timing",
+   "check": "operational assumption - confirm with vendor; gate priced as a premium tier, never in the baseline claim"
+  },
+  {
+   "a": "Only the keyword and bid levers free ad spend",
+   "why": "the click is paid before the consumer types a debt amount, so the debt rules act at capture (form rules, routing) or after; no headline number assumes any spend redeployment",
+   "check": "lever tiers stated in Section 4; filter-only economics shown"
+  },
+  {
+   "a": "Media cost per lead is not in the file",
+   "why": "the deal cannot be judged on revenue alone, since every avoided lead also avoids its ad spend",
+   "check": "break-even media cost computed ($20.2/lead) and profit shown across $10/$20/$25"
+  },
+  {
+   "a": "Why student-loan leads cannot convert is industry knowledge",
+   "why": "that debt settlement cannot address federal student loans is product scope, from outside this file; the file itself contributes the 0-of-95 outcome and the loan-theme close rates",
+   "check": "labeled as domain knowledge in 3.1"
+  }
+ ],
+ "stack_bad": [
+  {
+   "step": "Baseline",
+   "bad_n": 488,
+   "bad_rate": 16.15
+  },
+  {
+   "step": "L1 Pause student-loan keywords",
+   "removed_bad_rate": 32.6,
+   "bad_n": 457,
+   "bad_rate": 15.62,
+   "bad_ci": [
+    14.35,
+    16.98
+   ]
+  },
+  {
+   "step": "L3 Stop buying sub-$10k debt",
+   "removed_bad_rate": 23.8,
+   "bad_n": 355,
+   "bad_rate": 14.22,
+   "bad_ci": [
+    12.9,
+    15.64
+   ]
+  },
+  {
+   "step": "L4 Stop buying $100k+ debt",
+   "removed_bad_rate": 20.1,
+   "bad_n": 318,
+   "bad_rate": 13.75,
+   "bad_ci": [
+    12.41,
+    15.21
+   ]
+  }
+ ],
+ "stack_bad_extra": {
+  "dq_today": 212,
+  "dq_after": 117,
+  "bad_drop_pct": 34.8,
+  "vol_drop_pct": 23.4,
+  "rejected_spend_today": 14640,
+  "rejected_spend_after": 10494
+ },
+ "routing": {
+  "excluded": 708,
+  "kw": 95,
+  "routed": 613,
+  "gap": 14301,
+  "breakeven": 23.33,
+  "breakeven_c10": 21.78,
+  "breakeven_c25": 19.46
+ },
+ "mature_baseline": {
+  "today": 9.14,
+  "after": 10.2,
+  "bad_today": 14.9,
+  "bad_after": 12.8
+ }
+}

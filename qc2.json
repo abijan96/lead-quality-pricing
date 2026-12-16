@@ -1,0 +1,167 @@
+[
+ {
+  "check": "rowcount==3021",
+  "pass": true,
+  "detail": "3021"
+ },
+ {
+  "check": "status map exhaustive",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "groups partition N",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "closed two-path",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "junk v2: -no surnames not flagged",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "junk v2: canonical placeholders flagged",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all Closed+EP midnight",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "content: no content-network campaigns",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "trend sums N",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "student-loan kw zero closes",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "multivariate models converged",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "holdout partition",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "stack conserves closes",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "headline rates carry CI",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "student-loan spend = n x $30",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "power sizes computed in pipeline",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "DQ status unused before June, in use after",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "june attribution covers both channels and 2+ partners",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "sub-$10k trails mid bands in every month May-Sep",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "break-even rebuild restores publisher revenue",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "debt groups partition N",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "waffle counts consistent",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "merge examples: outcome rows midnight, blank row keeps time",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "LPM slopes agree in sign with logistic tests",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "combined low-debt share drifts modestly (no tripling)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sept projection sane",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "zone maps one-to-one onto channel",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "breakeven media cost restores parity",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "gap closure between 70 and 95 pct",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "stack overlap explains lever-count gaps",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "stack_bad mask equals stack mask",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "holdout bad falls",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sept half-rate projection between current and full",
+  "pass": true,
+  "detail": ""
+ }
+]
